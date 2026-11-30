@@ -58,7 +58,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/MetaCubeX/ClashMetaForAndroid/releases/latest"><img src="assets/releases/metacubex-clashmetaforandroid.svg" width="85" height="20" align="right" alt="v2.11.37"></a>
 <img src="https://github.com/MetaCubeX.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/MetaCubeX/ClashMetaForAndroid"><b>ClashMeta Android</b></a>&nbsp;&nbsp;<sub>★&nbsp;50k</sub><br>
+<a href="https://github.com/MetaCubeX/ClashMetaForAndroid"><b>ClashMeta Android</b></a>&nbsp;&nbsp;<sub>★&nbsp;51k</sub><br>
 <sub>Android 规则代理客户端</sub>
 </td>
 </tr>
@@ -180,7 +180,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/go-acme/lego/releases/latest"><img src="assets/releases/go-acme-lego.svg" width="71" height="20" align="right" alt="v5.8.1"></a>
+<a href="https://github.com/go-acme/lego/releases/latest"><img src="assets/releases/go-acme-lego.svg" width="71" height="20" align="right" alt="v5.8.2"></a>
 <img src="https://github.com/go-acme.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/go-acme/lego"><b>lego</b></a>&nbsp;&nbsp;<sub>★&nbsp;10k</sub><br>
 <sub>Let's Encrypt / ACME 客户端</sub>
