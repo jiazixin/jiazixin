@@ -166,7 +166,7 @@
 <sub>分布式可靠键值存储</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/opentofu/opentofu/releases/latest"><img src="assets/releases/opentofu-opentofu.svg" width="85" height="20" align="right" alt="v1.13.10"></a>
+<a href="https://github.com/opentofu/opentofu/releases/latest"><img src="assets/releases/opentofu-opentofu.svg" width="85" height="20" align="right" alt="v1.13.11"></a>
 <img src="https://github.com/opentofu.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/opentofu/opentofu"><b>opentofu</b></a>&nbsp;&nbsp;<sub>★&nbsp;31k</sub><br>
 <sub>开源的基础设施即代码</sub>
@@ -264,7 +264,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/Nongfsq/ftop/releases/latest"><img src="assets/releases/nongfsq-ftop.svg" width="78" height="20" align="right" alt="v0.2.11"></a>
 <img src="https://github.com/Nongfsq.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/Nongfsq/ftop"><b>ftop</b></a>&nbsp;&nbsp;<sub>★&nbsp;453</sub><br>
+<a href="https://github.com/Nongfsq/ftop"><b>ftop</b></a>&nbsp;&nbsp;<sub>★&nbsp;455</sub><br>
 <sub>Apple Silicon 系统监控</sub>
 </td>
 <td width="50%" valign="top">
