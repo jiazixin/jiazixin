@@ -180,7 +180,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/go-acme/lego/releases/latest"><img src="assets/releases/go-acme-lego.svg" width="71" height="20" align="right" alt="v5.8.2"></a>
+<a href="https://github.com/go-acme/lego/releases/latest"><img src="assets/releases/go-acme-lego.svg" width="71" height="20" align="right" alt="v5.9.0"></a>
 <img src="https://github.com/go-acme.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/go-acme/lego"><b>lego</b></a>&nbsp;&nbsp;<sub>★&nbsp;10k</sub><br>
 <sub>Let's Encrypt / ACME 客户端</sub>
@@ -268,7 +268,7 @@
 <sub>Apple Silicon 系统监控</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ventoy/Ventoy/releases/latest"><img src="assets/releases/ventoy-ventoy.svg" width="78" height="20" align="right" alt="v1.1.18"></a>
+<a href="https://github.com/ventoy/Ventoy/releases/latest"><img src="assets/releases/ventoy-ventoy.svg" width="78" height="20" align="right" alt="v1.1.19"></a>
 <img src="https://github.com/ventoy.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/ventoy/Ventoy"><b>Ventoy</b></a>&nbsp;&nbsp;<sub>★&nbsp;81k</sub><br>
 <sub>多系统启动 U 盘方案</sub>
