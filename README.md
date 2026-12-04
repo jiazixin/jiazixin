@@ -152,7 +152,7 @@
 <sub>OCI 原生镜像仓库</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/regclient/regclient/releases/latest"><img src="assets/releases/regclient-regclient.svg" width="78" height="20" align="right" alt="v0.11.7"></a>
+<a href="https://github.com/regclient/regclient/releases/latest"><img src="assets/releases/regclient-regclient.svg" width="78" height="20" align="right" alt="v0.12.0"></a>
 <img src="https://github.com/regclient.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/regclient/regclient"><b>regclient</b></a>&nbsp;&nbsp;<sub>★&nbsp;2k</sub><br>
 <sub>OCI 仓库客户端与 regctl</sub>
@@ -264,7 +264,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/Nongfsq/ftop/releases/latest"><img src="assets/releases/nongfsq-ftop.svg" width="78" height="20" align="right" alt="v0.2.11"></a>
 <img src="https://github.com/Nongfsq.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/Nongfsq/ftop"><b>ftop</b></a>&nbsp;&nbsp;<sub>★&nbsp;456</sub><br>
+<a href="https://github.com/Nongfsq/ftop"><b>ftop</b></a>&nbsp;&nbsp;<sub>★&nbsp;457</sub><br>
 <sub>Apple Silicon 系统监控</sub>
 </td>
 <td width="50%" valign="top">
