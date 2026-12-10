@@ -86,7 +86,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/prometheus/prometheus/releases/latest"><img src="assets/releases/prometheus-prometheus.svg" width="78" height="20" align="right" alt="v3.16.0"></a>
 <img src="https://github.com/prometheus.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/prometheus/prometheus"><b>prometheus</b></a>&nbsp;&nbsp;<sub>★&nbsp;68k</sub><br>
+<a href="https://github.com/prometheus/prometheus"><b>prometheus</b></a>&nbsp;&nbsp;<sub>★&nbsp;69k</sub><br>
 <sub>监控系统与时序数据库</sub>
 </td>
 <td width="50%" valign="top">
@@ -112,7 +112,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/grafana/alloy/releases/latest"><img src="assets/releases/grafana-alloy.svg" width="78" height="20" align="right" alt="v1.22.0"></a>
+<a href="https://github.com/grafana/alloy/releases/latest"><img src="assets/releases/grafana-alloy.svg" width="78" height="20" align="right" alt="v1.22.1"></a>
 <img src="https://github.com/grafana.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/grafana/alloy"><b>alloy</b></a>&nbsp;&nbsp;<sub>★&nbsp;3.7k</sub><br>
 <sub>OTel Collector 发行版</sub>
@@ -140,7 +140,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/goharbor/harbor-cli/releases/latest"><img src="assets/releases/goharbor-harbor-cli.svg" width="78" height="20" align="right" alt="v0.0.28"></a>
 <img src="https://github.com/goharbor.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/goharbor/harbor-cli"><b>harbor-cli</b></a>&nbsp;&nbsp;<sub>★&nbsp;169</sub><br>
+<a href="https://github.com/goharbor/harbor-cli"><b>harbor-cli</b></a>&nbsp;&nbsp;<sub>★&nbsp;170</sub><br>
 <sub>Harbor 官方命令行</sub>
 </td>
 </tr>
@@ -180,7 +180,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/go-acme/lego/releases/latest"><img src="assets/releases/go-acme-lego.svg" width="71" height="20" align="right" alt="v5.9.0"></a>
+<a href="https://github.com/go-acme/lego/releases/latest"><img src="assets/releases/go-acme-lego.svg" width="78" height="20" align="right" alt="v5.10.0"></a>
 <img src="https://github.com/go-acme.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/go-acme/lego"><b>lego</b></a>&nbsp;&nbsp;<sub>★&nbsp;10k</sub><br>
 <sub>Let's Encrypt / ACME 客户端</sub>
@@ -250,7 +250,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/iina/iina/releases/latest"><img src="assets/releases/iina-iina.svg" width="71" height="20" align="right" alt="v1.5.2"></a>
 <img src="https://github.com/iina.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/iina/iina"><b>IINA</b></a>&nbsp;&nbsp;<sub>★&nbsp;47k</sub><br>
+<a href="https://github.com/iina/iina"><b>IINA</b></a>&nbsp;&nbsp;<sub>★&nbsp;48k</sub><br>
 <sub>macOS 现代视频播放器</sub>
 </td>
 <td width="50%" valign="top">
@@ -264,7 +264,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/Nongfsq/ftop/releases/latest"><img src="assets/releases/nongfsq-ftop.svg" width="78" height="20" align="right" alt="v0.2.11"></a>
 <img src="https://github.com/Nongfsq.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/Nongfsq/ftop"><b>ftop</b></a>&nbsp;&nbsp;<sub>★&nbsp;459</sub><br>
+<a href="https://github.com/Nongfsq/ftop"><b>ftop</b></a>&nbsp;&nbsp;<sub>★&nbsp;461</sub><br>
 <sub>Apple Silicon 系统监控</sub>
 </td>
 <td width="50%" valign="top">
