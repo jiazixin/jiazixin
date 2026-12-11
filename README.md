@@ -42,7 +42,7 @@
 <sub>内网穿透，暴露 NAT 后的服务</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/SagerNet/sing-box/releases/latest"><img src="assets/releases/sagernet-sing-box.svg" width="78" height="20" align="right" alt="v1.14.8"></a>
+<a href="https://github.com/SagerNet/sing-box/releases/latest"><img src="assets/releases/sagernet-sing-box.svg" width="78" height="20" align="right" alt="v1.14.9"></a>
 <img src="https://github.com/SagerNet.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/SagerNet/sing-box"><b>sing-box</b></a>&nbsp;&nbsp;<sub>★&nbsp;41k</sub><br>
 <sub>通用代理平台</sub>
@@ -84,7 +84,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/prometheus/prometheus/releases/latest"><img src="assets/releases/prometheus-prometheus.svg" width="78" height="20" align="right" alt="v3.16.0"></a>
+<a href="https://github.com/prometheus/prometheus/releases/latest"><img src="assets/releases/prometheus-prometheus.svg" width="78" height="20" align="right" alt="v3.17.0"></a>
 <img src="https://github.com/prometheus.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/prometheus/prometheus"><b>prometheus</b></a>&nbsp;&nbsp;<sub>★&nbsp;69k</sub><br>
 <sub>监控系统与时序数据库</sub>
@@ -114,7 +114,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/grafana/alloy/releases/latest"><img src="assets/releases/grafana-alloy.svg" width="78" height="20" align="right" alt="v1.22.1"></a>
 <img src="https://github.com/grafana.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/grafana/alloy"><b>alloy</b></a>&nbsp;&nbsp;<sub>★&nbsp;3.7k</sub><br>
+<a href="https://github.com/grafana/alloy"><b>alloy</b></a>&nbsp;&nbsp;<sub>★&nbsp;3.8k</sub><br>
 <sub>OTel Collector 发行版</sub>
 </td>
 <td width="50%" valign="top">
