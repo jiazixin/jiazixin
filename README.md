@@ -56,7 +56,7 @@
 <sub>Mihomo 内核的桌面客户端</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/MetaCubeX/ClashMetaForAndroid/releases/latest"><img src="assets/releases/metacubex-clashmetaforandroid.svg" width="85" height="20" align="right" alt="v2.11.37"></a>
+<a href="https://github.com/MetaCubeX/ClashMetaForAndroid/releases/latest"><img src="assets/releases/metacubex-clashmetaforandroid.svg" width="85" height="20" align="right" alt="v2.11.38"></a>
 <img src="https://github.com/MetaCubeX.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/MetaCubeX/ClashMetaForAndroid"><b>ClashMeta Android</b></a>&nbsp;&nbsp;<sub>★&nbsp;51k</sub><br>
 <sub>Android 规则代理客户端</sub>
