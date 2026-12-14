@@ -132,7 +132,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/goharbor/harbor/releases/latest"><img src="assets/releases/goharbor-harbor.svg" width="78" height="20" align="right" alt="v2.15.5"></a>
+<a href="https://github.com/goharbor/harbor/releases/latest"><img src="assets/releases/goharbor-harbor.svg" width="78" height="20" align="right" alt="v2.16.0"></a>
 <img src="https://github.com/goharbor.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/goharbor/harbor"><b>harbor</b></a>&nbsp;&nbsp;<sub>★&nbsp;30k</sub><br>
 <sub>云原生镜像仓库</sub>
@@ -188,7 +188,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/smallstep/certificates/releases/latest"><img src="assets/releases/smallstep-certificates.svg" width="78" height="20" align="right" alt="v0.30.2"></a>
 <img src="https://github.com/smallstep.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/smallstep/certificates"><b>certificates</b></a>&nbsp;&nbsp;<sub>★&nbsp;9.1k</sub><br>
+<a href="https://github.com/smallstep/certificates"><b>certificates</b></a>&nbsp;&nbsp;<sub>★&nbsp;9.2k</sub><br>
 <sub>私有 CA 与 ACME 服务</sub>
 </td>
 </tr>
