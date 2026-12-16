@@ -138,7 +138,7 @@
 <sub>云原生镜像仓库</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/goharbor/harbor-cli/releases/latest"><img src="assets/releases/goharbor-harbor-cli.svg" width="78" height="20" align="right" alt="v0.0.28"></a>
+<a href="https://github.com/goharbor/harbor-cli/releases/latest"><img src="assets/releases/goharbor-harbor-cli.svg" width="78" height="20" align="right" alt="v0.0.29"></a>
 <img src="https://github.com/goharbor.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/goharbor/harbor-cli"><b>harbor-cli</b></a>&nbsp;&nbsp;<sub>★&nbsp;170</sub><br>
 <sub>Harbor 官方命令行</sub>
@@ -160,7 +160,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/etcd-io/etcd/releases/latest"><img src="assets/releases/etcd-io-etcd.svg" width="71" height="20" align="right" alt="v3.7.4"></a>
+<a href="https://github.com/etcd-io/etcd/releases/latest"><img src="assets/releases/etcd-io-etcd.svg" width="71" height="20" align="right" alt="v3.7.5"></a>
 <img src="https://github.com/etcd-io.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/etcd-io/etcd"><b>etcd</b></a>&nbsp;&nbsp;<sub>★&nbsp;53k</sub><br>
 <sub>分布式可靠键值存储</sub>
@@ -186,7 +186,7 @@
 <sub>Let's Encrypt / ACME 客户端</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/smallstep/certificates/releases/latest"><img src="assets/releases/smallstep-certificates.svg" width="78" height="20" align="right" alt="v0.30.2"></a>
+<a href="https://github.com/smallstep/certificates/releases/latest"><img src="assets/releases/smallstep-certificates.svg" width="78" height="20" align="right" alt="v0.31.0"></a>
 <img src="https://github.com/smallstep.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/smallstep/certificates"><b>certificates</b></a>&nbsp;&nbsp;<sub>★&nbsp;9.2k</sub><br>
 <sub>私有 CA 与 ACME 服务</sub>
@@ -194,7 +194,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/smallstep/cli/releases/latest"><img src="assets/releases/smallstep-cli.svg" width="78" height="20" align="right" alt="v0.31.0"></a>
+<a href="https://github.com/smallstep/cli/releases/latest"><img src="assets/releases/smallstep-cli.svg" width="78" height="20" align="right" alt="v0.31.1"></a>
 <img src="https://github.com/smallstep.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/smallstep/cli"><b>step cli</b></a>&nbsp;&nbsp;<sub>★&nbsp;4.4k</sub><br>
 <sub>X.509 / JWT 瑞士军刀</sub>
@@ -264,7 +264,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/Nongfsq/ftop/releases/latest"><img src="assets/releases/nongfsq-ftop.svg" width="78" height="20" align="right" alt="v0.2.11"></a>
 <img src="https://github.com/Nongfsq.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/Nongfsq/ftop"><b>ftop</b></a>&nbsp;&nbsp;<sub>★&nbsp;463</sub><br>
+<a href="https://github.com/Nongfsq/ftop"><b>ftop</b></a>&nbsp;&nbsp;<sub>★&nbsp;464</sub><br>
 <sub>Apple Silicon 系统监控</sub>
 </td>
 <td width="50%" valign="top">
