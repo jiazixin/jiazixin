@@ -140,7 +140,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/goharbor/harbor-cli/releases/latest"><img src="assets/releases/goharbor-harbor-cli.svg" width="78" height="20" align="right" alt="v0.0.29"></a>
 <img src="https://github.com/goharbor.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/goharbor/harbor-cli"><b>harbor-cli</b></a>&nbsp;&nbsp;<sub>★&nbsp;170</sub><br>
+<a href="https://github.com/goharbor/harbor-cli"><b>harbor-cli</b></a>&nbsp;&nbsp;<sub>★&nbsp;171</sub><br>
 <sub>Harbor 官方命令行</sub>
 </td>
 </tr>
