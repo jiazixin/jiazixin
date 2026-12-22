@@ -86,7 +86,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/prometheus/prometheus/releases/latest"><img src="assets/releases/prometheus-prometheus.svg" width="78" height="20" align="right" alt="v3.17.0"></a>
 <img src="https://github.com/prometheus.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/prometheus/prometheus"><b>prometheus</b></a>&nbsp;&nbsp;<sub>★&nbsp;68k</sub><br>
+<a href="https://github.com/prometheus/prometheus"><b>prometheus</b></a>&nbsp;&nbsp;<sub>★&nbsp;69k</sub><br>
 <sub>监控系统与时序数据库</sub>
 </td>
 <td width="50%" valign="top">
@@ -220,7 +220,7 @@
 <sub>多存储聚合的文件列表</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/sigoden/dufs/releases/latest"><img src="assets/releases/sigoden-dufs.svg" width="78" height="20" align="right" alt="v0.47.0"></a>
+<a href="https://github.com/sigoden/dufs/releases/latest"><img src="assets/releases/sigoden-dufs.svg" width="78" height="20" align="right" alt="v0.48.0"></a>
 <img src="https://github.com/sigoden.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/sigoden/dufs"><b>dufs</b></a>&nbsp;&nbsp;<sub>★&nbsp;11k</sub><br>
 <sub>支持 WebDAV 的文件服务器</sub>
@@ -264,7 +264,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/Nongfsq/ftop/releases/latest"><img src="assets/releases/nongfsq-ftop.svg" width="78" height="20" align="right" alt="v0.2.11"></a>
 <img src="https://github.com/Nongfsq.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/Nongfsq/ftop"><b>ftop</b></a>&nbsp;&nbsp;<sub>★&nbsp;467</sub><br>
+<a href="https://github.com/Nongfsq/ftop"><b>ftop</b></a>&nbsp;&nbsp;<sub>★&nbsp;469</sub><br>
 <sub>Apple Silicon 系统监控</sub>
 </td>
 <td width="50%" valign="top">
