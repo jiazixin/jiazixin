@@ -86,7 +86,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/prometheus/prometheus/releases/latest"><img src="assets/releases/prometheus-prometheus.svg" width="78" height="20" align="right" alt="v3.17.0"></a>
 <img src="https://github.com/prometheus.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/prometheus/prometheus"><b>prometheus</b></a>&nbsp;&nbsp;<sub>★&nbsp;69k</sub><br>
+<a href="https://github.com/prometheus/prometheus"><b>prometheus</b></a>&nbsp;&nbsp;<sub>★&nbsp;68k</sub><br>
 <sub>监控系统与时序数据库</sub>
 </td>
 <td width="50%" valign="top">
@@ -148,7 +148,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/project-zot/zot/releases/latest"><img src="assets/releases/project-zot-zot.svg" width="78" height="20" align="right" alt="v2.1.24"></a>
 <img src="https://github.com/project-zot.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/project-zot/zot"><b>zot</b></a>&nbsp;&nbsp;<sub>★&nbsp;3.2k</sub><br>
+<a href="https://github.com/project-zot/zot"><b>zot</b></a>&nbsp;&nbsp;<sub>★&nbsp;3.3k</sub><br>
 <sub>OCI 原生镜像仓库</sub>
 </td>
 <td width="50%" valign="top">
