@@ -220,7 +220,7 @@
 <sub>多存储聚合的文件列表</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/sigoden/dufs/releases/latest"><img src="assets/releases/sigoden-dufs.svg" width="78" height="20" align="right" alt="v0.48.0"></a>
+<a href="https://github.com/sigoden/dufs/releases/latest"><img src="assets/releases/sigoden-dufs.svg" width="78" height="20" align="right" alt="v0.49.0"></a>
 <img src="https://github.com/sigoden.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/sigoden/dufs"><b>dufs</b></a>&nbsp;&nbsp;<sub>★&nbsp;11k</sub><br>
 <sub>支持 WebDAV 的文件服务器</sub>
