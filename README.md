@@ -42,7 +42,7 @@
 <sub>内网穿透，暴露 NAT 后的服务</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/SagerNet/sing-box/releases/latest"><img src="assets/releases/sagernet-sing-box.svg" width="85" height="20" align="right" alt="v1.14.11"></a>
+<a href="https://github.com/SagerNet/sing-box/releases/latest"><img src="assets/releases/sagernet-sing-box.svg" width="85" height="20" align="right" alt="v1.14.12"></a>
 <img src="https://github.com/SagerNet.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/SagerNet/sing-box"><b>sing-box</b></a>&nbsp;&nbsp;<sub>★&nbsp;41k</sub><br>
 <sub>通用代理平台</sub>
@@ -228,7 +228,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/hslr-s/sun-panel/releases/latest"><img src="assets/releases/hslr-s-sun-panel.svg" width="71" height="20" align="right" alt="v2.0.2"></a>
+<a href="https://github.com/hslr-s/sun-panel/releases/latest"><img src="assets/releases/hslr-s-sun-panel.svg" width="71" height="20" align="right" alt="v2.0.3"></a>
 <img src="https://github.com/hslr-s.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/hslr-s/sun-panel"><b>sun-panel</b></a>&nbsp;&nbsp;<sub>★&nbsp;5.5k</sub><br>
 <sub>服务器 / NAS 导航面板</sub>
@@ -264,7 +264,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/Nongfsq/ftop/releases/latest"><img src="assets/releases/nongfsq-ftop.svg" width="78" height="20" align="right" alt="v0.2.12"></a>
 <img src="https://github.com/Nongfsq.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/Nongfsq/ftop"><b>ftop</b></a>&nbsp;&nbsp;<sub>★&nbsp;470</sub><br>
+<a href="https://github.com/Nongfsq/ftop"><b>ftop</b></a>&nbsp;&nbsp;<sub>★&nbsp;472</sub><br>
 <sub>Apple Silicon 系统监控</sub>
 </td>
 <td width="50%" valign="top">
