@@ -42,9 +42,9 @@
 <sub>内网穿透，暴露 NAT 后的服务</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/SagerNet/sing-box/releases/latest"><img src="assets/releases/sagernet-sing-box.svg" width="85" height="20" align="right" alt="v1.14.12"></a>
+<a href="https://github.com/SagerNet/sing-box/releases/latest"><img src="assets/releases/sagernet-sing-box.svg" width="85" height="20" align="right" alt="v1.14.13"></a>
 <img src="https://github.com/SagerNet.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/SagerNet/sing-box"><b>sing-box</b></a>&nbsp;&nbsp;<sub>★&nbsp;41k</sub><br>
+<a href="https://github.com/SagerNet/sing-box"><b>sing-box</b></a>&nbsp;&nbsp;<sub>★&nbsp;42k</sub><br>
 <sub>通用代理平台</sub>
 </td>
 </tr>
@@ -70,7 +70,7 @@
 <sub>自动 HTTPS 的 Web 服务器</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/jeessy2/ddns-go/releases/latest"><img src="assets/releases/jeessy2-ddns-go.svg" width="71" height="20" align="right" alt="v7.0.5"></a>
+<a href="https://github.com/jeessy2/ddns-go/releases/latest"><img src="assets/releases/jeessy2-ddns-go.svg" width="71" height="20" align="right" alt="v7.0.8"></a>
 <img src="https://github.com/jeessy2.png?size=64" width="32" height="32" align="left" alt="">
 <a href="https://github.com/jeessy2/ddns-go"><b>ddns-go</b></a>&nbsp;&nbsp;<sub>★&nbsp;18k</sub><br>
 <sub>支持主流服务商的 DDNS</sub>
@@ -264,7 +264,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/Nongfsq/ftop/releases/latest"><img src="assets/releases/nongfsq-ftop.svg" width="78" height="20" align="right" alt="v0.2.13"></a>
 <img src="https://github.com/Nongfsq.png?size=64" width="32" height="32" align="left" alt="">
-<a href="https://github.com/Nongfsq/ftop"><b>ftop</b></a>&nbsp;&nbsp;<sub>★&nbsp;472</sub><br>
+<a href="https://github.com/Nongfsq/ftop"><b>ftop</b></a>&nbsp;&nbsp;<sub>★&nbsp;473</sub><br>
 <sub>Apple Silicon 系统监控</sub>
 </td>
 <td width="50%" valign="top">
